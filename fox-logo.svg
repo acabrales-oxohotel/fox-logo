@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="FOX by OxoHotel">
+  <style>
+    .oreja-i, .oreja-d { transform-box: fill-box; transform-origin: 50% 100%; }
+    .oreja-i { animation: oreja-i 5s ease-in-out infinite; }
+    .oreja-d { animation: oreja-d 5s ease-in-out infinite 0.2s; }
+    @keyframes oreja-i { 0%, 82%, 100% { transform: rotate(0); } 88% { transform: rotate(-9deg); } 94% { transform: rotate(2deg); } }
+    @keyframes oreja-d { 0%, 82%, 100% { transform: rotate(0); } 88% { transform: rotate(9deg); } 94% { transform: rotate(-2deg); } }
+    .ojo { transform-box: fill-box; transform-origin: 50% 50%; animation: parpado 4s ease-in-out infinite; }
+    @keyframes parpado { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(0.1); } }
+    .cabeza { transform-box: fill-box; transform-origin: 50% 100%; animation: respira 3s ease-in-out infinite; }
+    @keyframes respira { 0%, 100% { transform: translateY(0) scale(1); } 50% { transform: translateY(-2px) scale(1.012); } }
+    .brillo { animation: brillo 4s ease-in-out infinite; }
+    @keyframes brillo { 0%, 100% { opacity: 0.55; } 50% { opacity: 0.9; } }
+    @media (prefers-reduced-motion: reduce) { .oreja-i, .oreja-d, .ojo, .cabeza, .brillo { animation: none; } }
+  </style>
+  <g class="cabeza">
+    <path class="oreja-i" d="M26 24 L84 66 L40 108 Z" fill="#F26A21"/>
+    <path class="oreja-i" d="M40 50 L66 68 L44 90 Z" fill="#12263F"/>
+    <path class="oreja-d" d="M174 24 L116 66 L160 108 Z" fill="#F26A21"/>
+    <path class="oreja-d" d="M160 50 L134 68 L156 90 Z" fill="#12263F"/>
+    <path d="M34 78 Q100 40 166 78 L170 112 Q160 150 100 184 Q40 150 30 112 Z" fill="#F26A21"/>
+    <path d="M32 112 Q66 132 100 116 Q134 132 168 112 Q158 150 100 184 Q42 150 32 112 Z" fill="#FFEBD6"/>
+    <path d="M68 63 Q100 18 132 63 Z" fill="#FFC21A"/>
+    <rect x="60" y="60" width="80" height="9" rx="4.5" fill="#E89B00"/>
+    <rect x="95" y="30" width="10" height="30" rx="3" fill="#E89B00"/>
+    <g class="ojo"><ellipse cx="72" cy="100" rx="8" ry="10" fill="#12263F"/><circle class="brillo" cx="75" cy="96" r="3" fill="#fff"/></g>
+    <g class="ojo"><ellipse cx="128" cy="100" rx="8" ry="10" fill="#12263F"/><circle class="brillo" cx="131" cy="96" r="3" fill="#fff"/></g>
+    <path d="M91 166 Q100 160 109 166 Q106 178 100 180 Q94 178 91 166 Z" fill="#12263F"/>
+  </g>
+</svg>
